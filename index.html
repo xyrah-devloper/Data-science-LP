@@ -873,7 +873,6 @@
             font-size: 12.5px;
             color: var(--mist);
         }
-
         /* Hero Trust Row & Accreditations (Compact Grid Below Form) */
         
         .lg-trust {
@@ -3075,7 +3074,7 @@
             padding-top: 12px;
             gap: 16px;
         }
-
+        
         .lg-copy>.wm-lead {
             max-width: 62ch;
             margin: 0;
@@ -5104,7 +5103,7 @@
             border-color: #35A875 !important;
             color: #252B27 !important;
         }
-
+        
         .wm-callbtn:hover {
             background: #35A875 !important;
             border-color: #35A875 !important;
@@ -5579,27 +5578,34 @@
             transform: translate(-50%, -50%);
             animation: director-float 4s ease-in-out infinite;
         }
-
         /* Centred on the circle's rim at 45° (upper-left and lower-right) */
+        
         .director-experience {
             left: 14.6%;
             top: 14.6%;
         }
-
+        
         .director-students {
             left: 85.4%;
             top: 85.4%;
             animation-delay: -2s;
         }
-
+        
         @keyframes director-float {
-            0%, 100% { transform: translate(-50%, -50%) translateY(0); }
-            50% { transform: translate(-50%, -50%) translateY(-6px); }
+            0%,
+            100% {
+                transform: translate(-50%, -50%) translateY(0);
+            }
+            50% {
+                transform: translate(-50%, -50%) translateY(-6px);
+            }
         }
-
+        
         @media (prefers-reduced-motion: reduce) {
             .director-experience,
-            .director-students { animation: none; }
+            .director-students {
+                animation: none;
+            }
         }
         
         .hero-director figcaption {
@@ -5761,38 +5767,94 @@
             margin: 0;
         }
         /* Workflow box: full-width horizontal strip under the hero columns (desktop) */
+        
         @media (min-width: 981px) {
-            .lg-copy { grid-column: 1 / span 7; grid-row: 1; }
-            .lg-form { grid-column: 8 / span 5; grid-row: 1; }
-            .lg-grid > .ds-visual { grid-column: 1 / -1; grid-row: 2; margin-top: 8px; }
-            .lg-grid > .ds-visual .ds-pipeline-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
-            .lg-grid > .ds-visual .ds-pipe-card:last-child { grid-column: auto; }
-            .lg-grid > .ds-visual { padding: 20px 24px; border-radius: 18px; }
-            .lg-grid > .ds-visual .ds-visual-head > span:first-child { font-size: 18px; }
-            .lg-grid > .ds-visual .ds-pipe-card { padding: 16px 14px; min-height: 0; }
-            .lg-grid > .ds-visual .ds-pipe-title { font-size: 15px; }
-            .lg-grid > .ds-visual .ds-pipe-sub { font-size: 13px; }
-            .lg-grid > .ds-visual .ds-hero-metrics b { font-size: 19px; }
+            .lg-copy {
+                grid-column: 1 / span 7;
+                grid-row: 1;
+            }
+            .lg-form {
+                grid-column: 8 / span 5;
+                grid-row: 1;
+            }
+            .lg-grid>.ds-visual {
+                grid-column: 1 / -1;
+                grid-row: 2;
+                margin-top: 8px;
+            }
+            .lg-grid>.ds-visual .ds-pipeline-grid {
+                grid-template-columns: repeat(5, minmax(0, 1fr));
+                gap: 10px;
+            }
+            .lg-grid>.ds-visual .ds-pipe-card:last-child {
+                grid-column: auto;
+            }
+            .lg-grid>.ds-visual {
+                padding: 20px 24px;
+                border-radius: 18px;
+            }
+            .lg-grid>.ds-visual .ds-visual-head>span:first-child {
+                font-size: 18px;
+            }
+            .lg-grid>.ds-visual .ds-pipe-card {
+                padding: 16px 14px;
+                min-height: 0;
+            }
+            .lg-grid>.ds-visual .ds-pipe-title {
+                font-size: 15px;
+            }
+            .lg-grid>.ds-visual .ds-pipe-sub {
+                font-size: 13px;
+            }
+            .lg-grid>.ds-visual .ds-hero-metrics b {
+                font-size: 19px;
+            }
         }
-
         /* Hero CTA: highlighted and a little bigger */
+        
         .hero-ctas .wm-btn {
-            min-height: 60px !important;
+            width: 100% !important;
+            min-height: 66px !important;
             padding: 0 28px !important;
-            font-size: 15px !important;
+            font-size: 20px !important;
             font-weight: 800 !important;
             letter-spacing: 0.01em;
             background: #35A875 !important;
-            color: #252B27 !important;
+            color: #FFFFFF !important;
             border-color: #35A875 !important;
             box-shadow: 0 0 0 4px rgba(53, 168, 117, 0.18), 0 10px 28px rgba(53, 168, 117, 0.35);
         }
+
         .hero-ctas .wm-btn:hover {
-            background: #B8DDA4 !important;
-            border-color: #B8DDA4 !important;
+            background: #2C8F62 !important;
+            border-color: #2C8F62 !important;
+            color: #FFFFFF !important;
         }
+
         @media (max-width: 600px) {
-            .hero-ctas .wm-btn { min-height: 56px !important; font-size: 14px !important; }
+            .hero-ctas .wm-btn {
+                min-height: 60px !important;
+                font-size: 18px !important;
+            }
+        }
+        /* Closing CTA: "Talk to our expert" button, larger text, filled width */
+        .wm-closing .sec-cta .wm-btn-ghost {
+            min-height: 62px !important;
+            padding: 0 40px !important;
+            font-size: 19px !important;
+            font-weight: 800 !important;
+            letter-spacing: 0.02em !important;
+            justify-content: center !important;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 600px) {
+            .wm-closing .sec-cta .wm-btn-ghost {
+                min-height: 58px !important;
+                padding: 0 20px !important;
+                font-size: 17px !important;
+                white-space: normal;
+            }
         }
     </style>
 
@@ -6071,15 +6133,7 @@
         </ul> -->
             </nav>
             <div class="wm-navact">
-                <a class="wm-btn wm-nav-consult" href="#register-form">Book 1:1 Consultation</a>
-                <a class="wm-callbtn" href="tel:+919342258744" aria-label="Call Brand Monk Academy at +91 93422 58744">
-                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path
-              d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"
-              fill="currentColor" />
-          </svg>
-                    <span class="wm-callword" id="wm-call-rot">Call now</span>
-                </a>
+                <a class="wm-btn wm-nav-consult" href="#register-form">GET A 1:1 CONSULTATION NOW</a>
             </div>
         </div>
         <div class="wm-banner" role="status" aria-live="polite">
@@ -6167,7 +6221,7 @@
 
                 <div class="lg-grid">
                     <div class="lg-copy">
-                        <div class="lg-audience">Built for Working Pros, Freshers &amp; Students</div>
+                        <div class="lg-audience">Built for Working Professionals, Freshers &amp; Students</div>
                         <h1 id="hero-title">
                             <span class="hero-title-line hero-title-light">Become an High Paid</span>
                             <span class="hero-title-line hero-title-light"><span class="hero-title-highlight">AI Data Scientist</span> in just</span>
@@ -6180,7 +6234,7 @@
 
                         <!-- LEAD FORM sits immediately after headline & short description on mobile via CSS order -->
                         <div class="hero-ctas">
-                            <a class="wm-btn" href="#register-form">Book Your Free Expert Call</a>
+                            <a class="wm-btn" href="#register-form">Talk to Our Expert</a>
                         </div>
 
                         <ul class="lg-points" aria-label="Program highlights">
@@ -6194,45 +6248,45 @@
 
                     </div>
 
-                        <!-- Connected Data Science Workflow Preview (Left Column, Below Checklist) -->
-                        <div class="ds-visual" aria-label="Connected Data Science and AI application pipeline">
-                            <div class="ds-visual-head">
-                                <span>Integrated Data Science Workflow</span>
-                                <span class="ds-visual-live">SQL → Python → ML → AI App</span>
-                            </div>
-                            <ol class="ds-pipeline-grid" aria-label="SQL Database to Python Processing to Data Analysis to Machine Learning to AI Model to Application">
-                                <li class="ds-pipe-card">
-                                    <span class="ds-pipe-step">01 · SQL &amp; BI</span>
-                                    <strong class="ds-pipe-title">SQL · Excel · BI</strong>
-                                    <span class="ds-pipe-sub">Query &amp; ETL</span>
-                                </li>
-                                <li class="ds-pipe-card">
-                                    <span class="ds-pipe-step">02 · PYTHON</span>
-                                    <strong class="ds-pipe-title">NumPy &amp; Pandas</strong>
-                                    <span class="ds-pipe-sub">EDA &amp; Statistics</span>
-                                </li>
-                                <li class="ds-pipe-card ds-pipe-ml">
-                                    <span class="ds-pipe-step">03 · ML MODELS</span>
-                                    <strong class="ds-pipe-title">Train &amp; Evaluate</strong>
-                                    <span class="ds-pipe-sub">Supervised &amp; Cluster</span>
-                                </li>
-                                <li class="ds-pipe-card ds-pipe-ai">
-                                    <span class="ds-pipe-step">04 · AI MODEL</span>
-                                    <strong class="ds-pipe-title">Pre-built AI APIs</strong>
-                                    <span class="ds-pipe-sub">Model Selection</span>
-                                </li>
-                                <li class="ds-pipe-card ds-pipe-app">
-                                    <span class="ds-pipe-step">05 · APP</span>
-                                    <strong class="ds-pipe-title">Flask / FastAPI</strong>
-                                    <span class="ds-pipe-sub">Live Deployment</span>
-                                </li>
-                            </ol>
-                            <div class="ds-hero-metrics">
-                                <div><b>3 Months</b><span>12-Week Program</span></div>
-                                <div><b>2-3 Projects</b><span>Team + Individual</span></div>
-                                <div><b>20 Students</b><span>Max Cohort Cap</span></div>
-                            </div>
+                    <!-- Connected Data Science Workflow Preview (Left Column, Below Checklist) -->
+                    <div class="ds-visual" aria-label="Connected Data Science and AI application pipeline">
+                        <div class="ds-visual-head">
+                            <span>Integrated Data Science Workflow</span>
+                            <span class="ds-visual-live">SQL → Python → ML → AI App</span>
                         </div>
+                        <ol class="ds-pipeline-grid" aria-label="SQL Database to Python Processing to Data Analysis to Machine Learning to AI Model to Application">
+                            <li class="ds-pipe-card">
+                                <span class="ds-pipe-step">01 · SQL &amp; BI</span>
+                                <strong class="ds-pipe-title">SQL · Excel · BI</strong>
+                                <span class="ds-pipe-sub">Query &amp; ETL</span>
+                            </li>
+                            <li class="ds-pipe-card">
+                                <span class="ds-pipe-step">02 · PYTHON</span>
+                                <strong class="ds-pipe-title">NumPy &amp; Pandas</strong>
+                                <span class="ds-pipe-sub">EDA &amp; Statistics</span>
+                            </li>
+                            <li class="ds-pipe-card ds-pipe-ml">
+                                <span class="ds-pipe-step">03 · ML MODELS</span>
+                                <strong class="ds-pipe-title">Train &amp; Evaluate</strong>
+                                <span class="ds-pipe-sub">Supervised &amp; Cluster</span>
+                            </li>
+                            <li class="ds-pipe-card ds-pipe-ai">
+                                <span class="ds-pipe-step">04 · AI MODEL</span>
+                                <strong class="ds-pipe-title">Pre-built AI APIs</strong>
+                                <span class="ds-pipe-sub">Model Selection</span>
+                            </li>
+                            <li class="ds-pipe-card ds-pipe-app">
+                                <span class="ds-pipe-step">05 · APP</span>
+                                <strong class="ds-pipe-title">Flask / FastAPI</strong>
+                                <span class="ds-pipe-sub">Live Deployment</span>
+                            </li>
+                        </ol>
+                        <div class="ds-hero-metrics">
+                            <div><b>3 Months</b><span>12-Week Program</span></div>
+                            <div><b>2-3 Projects</b><span>Team + Individual</span></div>
+                            <div><b>20 Students</b><span>Max Cohort Cap</span></div>
+                        </div>
+                    </div>
 
                     <div class="lg-form hero-director">
                         <figure>
@@ -7960,4 +8014,3 @@
 </body>
 
 </html
-
